@@ -10,8 +10,9 @@ a{color:inherit}
 .hero{background:var(--pine);color:var(--bg);padding:5rem 0 4rem}
 .hero .amp{color:var(--knot)}
 .hero p{max-width:46rem;font-size:1.25rem;margin:0 0 1.5rem}
-.hero p a{color:#fff;text-decoration:underline;text-underline-offset:3px}
-.hero p a:hover{color:#f0c27a}
+.hero p a{color:#f0c27a;text-decoration:underline;text-underline-offset:3px}
+.hero p a:visited{color:#d39d4f}
+.hero p a:hover,.hero p a:focus-visible{color:#fff}
 .btn{display:inline-block;background:var(--knot);color:#fff;font-weight:700;padding:.8rem 1.4rem;border-radius:4px;text-decoration:none}
 .btn:hover{background:#9c6320}
 section{padding:3.5rem 0}
@@ -33,3 +34,5 @@ header.nav nav a:hover{border-bottom-color:var(--knot)}
 .logo{mix-blend-mode:multiply}
 @media(max-width:560px){header.nav{flex-wrap:wrap;justify-content:flex-start}header.nav nav{gap:.25rem 1rem;font-size:.95rem;justify-content:flex-start;margin-left:0;width:100%}}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.navlabel{color:#0c7d3f;padding:.35rem 0;border-bottom:2px solid transparent}
+header.nav nav a[aria-current="page"]{border-bottom-color:#0c7d3f}
