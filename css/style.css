@@ -1,7 +1,7 @@
-:root{--bg:#F1F3EE;--ink:#1B2A22;--pine:#1F3D30;--bark:#4B3626;--knot:#B9782A;--line:#D5DACF}
+:root{--serif:"adobe-garamond-pro","EB Garamond",Garamond,Georgia,serif;--bg:#F1F3EE;--ink:#1B2A22;--pine:#1F3D30;--bark:#4B3626;--knot:#B9782A;--line:#D5DACF}
 *{box-sizing:border-box}
-body{margin:0;font:18px/1.6 "Karla",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
-h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;line-height:1.1;margin:0 0 .5em}
+body{margin:0;font:20px/1.55 var(--serif);color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-family:var(--serif);line-height:1.1;margin:0 0 .5em}
 h1{font-size:clamp(2.6rem,8vw,5.5rem);font-weight:700}
 h2{font-size:clamp(1.7rem,4vw,2.4rem)}
 a{color:inherit}
@@ -22,9 +22,10 @@ section{padding:3.5rem 0}
 .bookbox{background:#fff;border:1px solid var(--line);padding:1.5rem;border-radius:6px}
 footer{border-top:1px solid var(--line);padding:2rem 0;font-size:.95rem}
 header.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.75rem 2rem;padding:1rem 1.25rem;max-width:1040px;margin:0 auto}
-.logo{display:block;height:56px;width:auto}
+.logo{display:block;height:50px;width:auto}
 header.nav nav{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
 header.nav nav a{text-decoration:none;font-weight:700;padding:.35rem 0;border-bottom:2px solid transparent}
 header.nav nav a:hover{border-bottom-color:var(--knot)}
 .pagetitle{font-size:clamp(2.2rem,6vw,3.5rem)}
-@media(max-width:560px){.logo{height:48px}}
+@media(max-width:560px){.logo{height:50px}}
+.logo{mix-blend-mode:multiply}
