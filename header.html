@@ -1,0 +1,15 @@
+<header class="nav">
+  <a href="{{ include.p }}index.html">
+    <picture>
+      <source media="(max-width:560px)" srcset="{{ include.p }}images/knottyandnice-icon-header.jpg" width="115" height="50">
+      <img class="logo" src="{{ include.p }}images/knottyandnice-logo-header.jpg" alt="Knotty &amp; Nice" width="186" height="50">
+    </picture>
+  </a>
+  <nav aria-label="Main">
+    <span class="navlabel">Cabins:</span>
+    <a href="{{ include.p }}cabins/overcliff.html"{% if page.url contains 'overcliff' %} aria-current="page"{% endif %}>Overcliff</a>
+    <a href="{{ include.p }}cabins/sunrise.html"{% if page.url contains 'sunrise' %} aria-current="page"{% endif %}>Sunrise</a>
+    <a href="{{ include.p }}cabins/rustic.html"{% if page.url contains 'rustic' %} aria-current="page"{% endif %}>Rustic</a>
+    <a href="tel:+15015200053">Call us</a>
+  </nav>
+</header>

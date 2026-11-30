@@ -7,9 +7,10 @@ h2{font-size:clamp(1.7rem,4vw,2.4rem)}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--knot);outline-offset:3px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
-.hero{background:var(--pine);color:var(--bg);padding:5rem 0 4rem}
+.hero{background:var(--pine);color:var(--bg);padding:2.25rem 0 3.5rem}
+.hero .wrap{max-width:54rem;padding:0 clamp(1.5rem,6vw,3.5rem)}
 .hero .amp{color:var(--knot)}
-.hero p{max-width:46rem;font-size:1.25rem;margin:0 0 1.5rem}
+.hero p{font-size:1.25rem;margin:0 0 1.5rem}
 .hero p a{color:#f0c27a;text-decoration:underline;text-underline-offset:3px}
 .hero p a:visited{color:#d39d4f}
 .hero p a:hover,.hero p a:focus-visible{color:#fff}

@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,19 +14,7 @@
 <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-<header class="nav">
-  <a href="../index.html"><picture>
-      <source media="(max-width:560px)" srcset="../images/knottyandnice-icon-header.jpg" width="115" height="50">
-      <img class="logo" src="../images/knottyandnice-logo-header.jpg" alt="Knotty &amp; Nice" width="186" height="50">
-    </picture></a>
-  <nav aria-label="Main">
-    <span class="navlabel">Cabins:</span>
-    <a href="../cabins/overcliff.html">Overcliff</a>
-    <a href="../cabins/sunrise.html" aria-current="page">Sunrise</a>
-    <a href="../cabins/rustic.html">Rustic</a>
-    <a href="tel:+15015200053">Call us</a>
-  </nav>
-</header>
+{% include header.html p="../" %}
 <main>
 <div class="wrap"><section>
   <h1 class="pagetitle">Sunrise</h1>
