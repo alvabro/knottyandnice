@@ -36,4 +36,4 @@ header.nav nav a:hover{border-bottom-color:var(--knot)}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .navlabel{color:#0c7d3f;padding:.35rem 0;border-bottom:2px solid transparent}
 header.nav nav a[aria-current="page"]{border-bottom-color:#0c7d3f}
-.main-photo{display:block;width:100%;height:clamp(260px,50vw,580px);object-fit:cover;object-position:50% 62%}
+.main-photo{display:block;width:100%;height:auto}
