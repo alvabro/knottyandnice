@@ -38,3 +38,8 @@ header.nav nav a:hover{border-bottom-color:var(--knot)}
 .navlabel{color:#0c7d3f;padding:.35rem 0;border-bottom:2px solid transparent}
 header.nav nav a[aria-current="page"]{border-bottom-color:#0c7d3f}
 .main-photo{display:block;width:100%;height:auto}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin:0 0 1.5rem}
+.gallery a{display:block}
+.gallery img{display:block;width:100%;height:auto}
+.gallery .lead{grid-column:1/-1}
+@media(max-width:560px){.gallery{grid-template-columns:repeat(2,1fr)}}
