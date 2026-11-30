@@ -21,11 +21,12 @@ section{padding:3.5rem 0}
 .facts{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding:0;list-style:none}
 .bookbox{background:#fff;border:1px solid var(--line);padding:1.5rem;border-radius:6px}
 footer{border-top:1px solid var(--line);padding:2rem 0;font-size:.95rem}
-header.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.75rem 2rem;padding:1rem 1.25rem;max-width:1040px;margin:0 auto}
+header.nav{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:.75rem 2rem;padding:1rem 1.25rem;max-width:1040px;margin:0 auto}
 .logo{display:block;height:50px;width:auto}
-header.nav nav{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem}
-header.nav nav a{text-decoration:none;font-weight:700;padding:.35rem 0;border-bottom:2px solid transparent}
+header.nav nav{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:.25rem 1.5rem;margin-left:auto}
+header.nav nav a{color:#0c7d3f;text-decoration:none;font-weight:700;padding:.35rem 0;border-bottom:2px solid transparent}
 header.nav nav a:hover{border-bottom-color:var(--knot)}
 .pagetitle{font-size:clamp(2.2rem,6vw,3.5rem)}
 @media(max-width:560px){.logo{height:50px}}
 .logo{mix-blend-mode:multiply}
+@media(max-width:560px){header.nav{flex-wrap:wrap;justify-content:flex-start}header.nav nav{gap:.25rem 1rem;font-size:.95rem;justify-content:flex-start;margin-left:0;width:100%}}
