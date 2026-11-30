@@ -43,3 +43,4 @@ header.nav nav a[aria-current="page"]{border-bottom-color:#0c7d3f}
 .gallery img{display:block;width:100%;height:auto}
 .gallery .lead{grid-column:1/-1}
 @media(max-width:560px){.gallery{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:760px){.hero .wrap{max-width:62rem}.hero p{column-count:2;column-gap:3rem}}
