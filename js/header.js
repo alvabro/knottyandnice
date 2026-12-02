@@ -13,8 +13,8 @@
     return '<nav class="sitenav" aria-label="Main">' +
       '<span class="navlabel">See our Cabins:</span>' +
       '<a href="' + b + 'cabins/overcliff.html"' + cur('overcliff') + '>OVERCLIFF</a>' +
-      '<a href="' + b + 'cabins/sunrise.html"' + cur('sunrise') + '>SUNRISE</a>' +
       '<a href="' + b + 'cabins/rustic.html"' + cur('rustic') + '>RUSTIC</a>' +
+      '<a href="' + b + 'cabins/sunrise.html"' + cur('sunrise') + '>SUNRISE</a>' +
       '<a href="' + b + 'index.html#contact">Contact Us</a>' +
       '</nav>';
   }
