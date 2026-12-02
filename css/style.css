@@ -124,3 +124,9 @@ section{padding:var(--space-l) 0}
 
 /* phones: 10px extra left/right space for all text */
 @media(max-width:560px){:root{--gutter:calc(clamp(1rem,4.5vw,1.75rem) + 10px)}}
+
+/* stacked cabin cards (phones and small tablets): center the info */
+@media(max-width:820px){
+  .stay-body{padding-left:var(--space-s);text-align:center}
+  .stay-body ul{text-align:center}
+}
