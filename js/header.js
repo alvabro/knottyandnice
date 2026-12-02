@@ -34,7 +34,8 @@
             '<img class="logo" src="' + b + 'images/knottyandnice-logo-header-02.jpg" alt="" height="50">' +
           '</picture>' +
         '</a>' +
-        nav(b) +
+        '<button class="menubtn" type="button" aria-expanded="false" aria-controls="main-menu"><span class="bars" aria-hidden="true"></span><span>Menu</span></button>' +
+        nav(b).replace('<nav class="sitenav"', '<nav id="main-menu" class="sitenav"') +
       '</div></header>';
 
     // Rollover images: only switch if the -02 files actually exist.
@@ -47,6 +48,35 @@
       hov.addEventListener('error', bad);
       if (hov.complete) { if (hov.naturalWidth) ok(); else bad(); }
     }
+
+    // Drop-down menu: when the menu cannot fit on one line next to the logo,
+    // header.nav gets the class "is-collapsed" and the menu becomes a button.
+    var hd = document.querySelector('header.nav');
+    var row = hd.querySelector('.navrow');
+    var menu = hd.querySelector('.sitenav');
+    var btn = hd.querySelector('.menubtn');
+    var logoLink = hd.querySelector('.logolink');
+    function setOpen(open) {
+      hd.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    function fit() {
+      hd.classList.remove('is-collapsed');
+      setOpen(false);
+      var cs = getComputedStyle(row);
+      var avail = row.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+      var gap = parseFloat(cs.columnGap) || 32;
+      if (logoLink.offsetWidth + gap + menu.offsetWidth > avail) hd.classList.add('is-collapsed');
+    }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); setOpen(!hd.classList.contains('open')); });
+    document.addEventListener('click', function (e) { if (!hd.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { setOpen(false); btn.focus(); } });
+    menu.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+    var t;
+    window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(fit, 60); });
+    window.addEventListener('load', fit);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    fit();
   }
 
   document.addEventListener('DOMContentLoaded', function () {
@@ -55,7 +85,7 @@
       var fb = f.getAttribute('data-base') || '';
       var thanks = f.hasAttribute('data-thanks');
       f.outerHTML =
-        '<footer' + (thanks ? ' class="has-thanks"' : '') + '><div class="wrap">' +
+        '<footer><div class="wrap">' +
           (thanks ? '<h2 class="thanks">Thank you.</h2>' : '') +
           '<div class="footrow">' +
             '<div class="footbrand">' +
