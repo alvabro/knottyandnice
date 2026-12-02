@@ -1,5 +1,5 @@
-/* Shared site script: builds the header and footer on every page, and
-   fills in the phone number and email so they are not plain text in the page.
+/* Shared site script: builds the header and footer on every page, and fills in
+   the phone number and email so they are not plain text in the page source.
    Edit the menu once in nav() and the header and footer both update. */
 (function () {
   // Contact details are kept in pieces so simple scrapers can't read them.
@@ -11,11 +11,11 @@
 
   function nav(b) {
     return '<nav class="sitenav" aria-label="Main">' +
-      '<span class="navlabel">Cabins:</span>' +
+      '<span class="navlabel">See our Cabins:</span>' +
       '<a href="' + b + 'cabins/overcliff.html"' + cur('overcliff') + '>OVERCLIFF</a>' +
       '<a href="' + b + 'cabins/sunrise.html"' + cur('sunrise') + '>SUNRISE</a>' +
       '<a href="' + b + 'cabins/rustic.html"' + cur('rustic') + '>RUSTIC</a>' +
-      '<a href="tel:+1' + PHONE.join('') + '">Call us</a>' +
+      '<a href="' + b + 'index.html#contact">Contact Us</a>' +
       '</nav>';
   }
 
@@ -23,7 +23,7 @@
   if (h) {
     var b = h.getAttribute('data-base') || '';
     h.outerHTML =
-      '<header class="nav">' +
+      '<header class="nav"><div class="wrap navrow">' +
         '<a class="logolink" href="' + b + 'index.html">' +
           '<picture class="logo-normal">' +
             '<source media="(max-width:560px)" srcset="' + b + 'images/knottyandnice-icon-header.jpg" width="115" height="50">' +
@@ -35,7 +35,7 @@
           '</picture>' +
         '</a>' +
         nav(b) +
-      '</header>';
+      '</div></header>';
 
     // Rollover images: only switch if the -02 files actually exist.
     var hov = document.querySelector('.logo-hover img');
@@ -53,20 +53,29 @@
     var f = document.getElementById('site-footer');
     if (f) {
       var fb = f.getAttribute('data-base') || '';
+      var thanks = f.hasAttribute('data-thanks');
       f.outerHTML =
-        '<footer><div class="wrap footrow">' +
-          '<span>&copy; Knotty &amp; Nice Cabins. Hot Springs, Arkansas.</span>' +
-          nav(fb) +
+        '<footer' + (thanks ? ' class="has-thanks"' : '') + '><div class="wrap">' +
+          (thanks ? '<h2 class="thanks">Thank you.</h2>' : '') +
+          '<div class="footrow">' +
+            '<div class="footbrand">' +
+              '<img class="footicon" src="' + fb + 'images/knottyandnice-icon-header.jpg" alt="" width="115" height="50">' +
+              '<span>&copy; Knotty &amp; Nice Cabins. ' + new Date().getFullYear() + '</span>' +
+            '</div>' +
+            nav(fb) +
+          '</div>' +
         '</div></footer>';
     }
-    var i, els = document.querySelectorAll('[data-phone]');
-    for (i = 0; i < els.length; i++) {
-      els[i].innerHTML = '<a href="tel:+1' + PHONE.join('') + '">' + PHONE.join('-') + '</a>';
+
+    var tel = 'tel:+1' + PHONE.join('');
+    var addr = MAIL[0] + '@' + MAIL[1];
+    function fill(attr, html) {
+      var els = document.querySelectorAll('[' + attr + ']');
+      for (var i = 0; i < els.length; i++) els[i].innerHTML = html;
     }
-    els = document.querySelectorAll('[data-email]');
-    for (i = 0; i < els.length; i++) {
-      var addr = MAIL[0] + '@' + MAIL[1];
-      els[i].innerHTML = '<a href="mailto:' + addr + '">' + addr + '</a>';
-    }
+    fill('data-phone', '<a href="' + tel + '">' + PHONE.join('-') + '</a>');
+    fill('data-email', '<a href="mailto:' + addr + '">' + addr + '</a>');
+    fill('data-call', '<a href="' + tel + '">Call</a>');
+    fill('data-mail', '<a href="mailto:' + addr + '">email</a>');
   });
 })();
