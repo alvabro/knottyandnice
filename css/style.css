@@ -36,7 +36,7 @@ header.nav{position:relative;z-index:20;background:#fff;border-bottom:1px solid 
 header.nav .sitenav{flex:none;flex-wrap:nowrap;white-space:nowrap;margin-left:auto}
 
 /* drop-down menu: switched on by header.js when the menu no longer fits on one line */
-.menubtn{display:none;align-items:center;gap:.55rem;margin-left:auto;background:none;border:1px solid var(--green);color:var(--green);font:inherit;padding:.4rem .9rem;cursor:pointer}
+.menubtn{display:none;align-items:center;gap:.55rem;margin-left:auto;background:none;border:0;color:var(--green);font:inherit;padding:.4rem 0;cursor:pointer}
 .menubtn .bars{display:inline-block;width:1.1em;height:.8em;border-top:2px solid currentColor;border-bottom:2px solid currentColor;position:relative}
 .menubtn .bars::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px solid currentColor;transform:translateY(-50%)}
 header.nav.is-collapsed .menubtn{display:inline-flex}
