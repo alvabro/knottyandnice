@@ -59,7 +59,7 @@ footer .sitenav a[aria-current="page"]{border-bottom-color:var(--tan)}
 /* ---------- home page ---------- */
 .main-photo{display:block;width:100%;height:auto}
 .bigtitle{font-size:var(--display);line-height:1.05;margin:0 0 .5em}
-.hero{background:var(--pine);color:#fff;padding:var(--space-m) 0 var(--space-l);display:flow-root}
+.hero{background:var(--pine);color:#fff;padding:0 0 var(--space-l);display:flow-root}
 .hero h1{font-size:var(--display);line-height:1.05;margin:0 0 .6em}
 .hero p{font-size:clamp(1.05rem,.5vw + 1rem,1.25rem);margin:0;hyphens:auto;-webkit-hyphens:auto}
 .hero p a{color:#f0c27a;text-decoration:underline;text-underline-offset:3px}
@@ -67,7 +67,7 @@ footer .sitenav a[aria-current="page"]{border-bottom-color:var(--tan)}
 .hero p a:hover,.hero p a:focus-visible{color:#fff}
 @media(min-width:760px){.hero p{column-count:2;column-gap:clamp(1.5rem,4vw,3rem)}}
 
-#stays{padding:calc(var(--space-l) - 30px) 0 var(--space-l)}
+#stays{padding:max(0px,calc(var(--space-l) - 50px)) 0 var(--space-l)}
 #stays .bigtitle{color:var(--clay);margin-bottom:var(--space-s)}
 .stays{display:grid;grid-template-columns:repeat(3,1fr)}
 @media(max-width:820px){.stays{grid-template-columns:1fr;gap:var(--space-s)}}
@@ -85,7 +85,7 @@ footer .sitenav a[aria-current="page"]{border-bottom-color:var(--tan)}
 .btn-outline{display:inline-block;align-self:center;margin-top:auto;border:1px solid currentColor;color:var(--pine);padding:.5rem clamp(1.1rem,3vw,1.6rem);font-size:clamp(1.15rem,2vw,1.35rem);letter-spacing:.03em;text-decoration:none}
 .btn-outline:hover{background:rgba(35,70,58,.12)}
 
-#contact{background:var(--beige);color:var(--pine);padding:calc(var(--space-l) - 30px) 0 var(--space-l);display:flow-root;scroll-margin-top:4rem}
+#contact{background:var(--beige);color:var(--pine);padding:max(0px,calc(var(--space-l) - 50px)) 0 var(--space-l);display:flow-root;scroll-margin-top:4rem}
 #contact .bigtitle{color:var(--pine);margin-bottom:.4em}
 .contactline{font-size:clamp(1.15rem,2.2vw,1.6rem);margin:0}
 #find{background:var(--mauve);color:var(--pine);padding:var(--space-l) 0}
