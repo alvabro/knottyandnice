@@ -57,7 +57,8 @@ footer .sitenav a[aria-current="page"]{border-bottom-color:var(--tan)}
 @media(max-width:700px){.footrow{flex-direction:column;align-items:flex-start}footer .sitenav{justify-content:flex-start}}
 
 /* ---------- home page ---------- */
-.main-photo{display:block;width:100%;height:auto}
+.main-crop{overflow:hidden}
+.main-photo{display:block;width:100%;height:auto;margin-top:calc(-1 * min(100px,7.8vw))}
 .bigtitle{font-size:var(--display);line-height:1.05;margin:0 0 .5em}
 .hero{background:var(--pine);color:#fff;padding:30px 0 var(--space-l);display:flow-root}
 .hero h1{font-size:var(--display);line-height:1.05;margin:0 0 .6em}
