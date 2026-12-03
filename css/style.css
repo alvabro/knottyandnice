@@ -140,3 +140,8 @@ section{padding:var(--space-l) 0}
 .cabin-band .pagetitle{color:#fff}
 .cabin-band .facts{margin:0;color:#fff}
 .wrap > section:first-child{padding-top:var(--space-m)}
+.wrap > section > h2:first-child{margin-top:0}
+.wrap > section > p + .gallery{margin-top:var(--space-m)}
+/* BOOK NOW in the green band: same outlined style as the buttons on the home page */
+.cabin-band .titlebar .btn{background:transparent;color:#fff;border:1px solid #fff;border-radius:0;padding:.5rem clamp(1.1rem,3vw,1.6rem);font-size:clamp(1.15rem,2vw,1.35rem);letter-spacing:.03em}
+.cabin-band .titlebar .btn:hover{background:rgba(255,255,255,.14)}
