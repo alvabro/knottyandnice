@@ -122,6 +122,9 @@ section{padding:var(--space-l) 0}
 .booksec{scroll-margin-top:20px;margin-top:var(--space-m)}
 .booksec .btn{margin-bottom:var(--space-s)}
 .bookbox{background:#fff;border:1px solid var(--line);padding:var(--space-s);border-radius:6px}
+#smoobuCalendarIframe iframe{max-width:100%;border:0}
+#smoobuCalendarIframe iframe.bigDevices{width:100%;max-width:1000px}
+#apartmentIframe3593617,#apartmentIframe3593617 iframe{max-width:100%}
 
 /* phones: 10px extra left/right space for all text */
 @media(max-width:560px){:root{--gutter:calc(clamp(1rem,4.5vw,1.75rem) + 10px)}}
