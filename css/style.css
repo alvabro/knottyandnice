@@ -131,3 +131,12 @@ section{padding:var(--space-l) 0}
   .stay-body{padding-left:var(--space-s);text-align:center}
   .stay-body ul{text-align:center}
 }
+
+/* cabin pages: full-width first photo, dark green band with title and first line of info */
+.cabin-img{display:block}
+.cabin-img img{display:block;width:100%;height:auto}
+.cabin-band{background:var(--pine);color:#fff;padding:var(--space-m) 0}
+.cabin-band .titlebar{border:0;padding:0;margin:0 0 .5rem}
+.cabin-band .pagetitle{color:#fff}
+.cabin-band .facts{margin:0;color:#fff}
+.wrap > section:first-child{padding-top:var(--space-m)}
