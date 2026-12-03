@@ -4,7 +4,7 @@
 (function () {
   // Contact details are kept in pieces so simple scrapers can't read them.
   var PHONE = ['501', '520', '0053'];
-  var MAIL = ['hello', 'example.com'];   // placeholder: replace with the real email, split at the @
+  var MAIL = ['knottyandnicebb', 'gmail.com'];   // email split at the @
 
   var path = location.pathname;
   function cur(name) { return path.indexOf(name) > -1 ? ' aria-current="page"' : ''; }
