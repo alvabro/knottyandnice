@@ -146,6 +146,9 @@ section{padding:var(--space-l) 0}
 .cabin-img{display:block}
 .cabin-img img{display:block;width:100%;height:auto}
 .cabin-band{background:var(--pine);color:#fff;padding:var(--space-m) 0}
+/* drop shadows on cabin pages: under the green band and under the main photo */
+.cabin-band{position:relative;z-index:3;box-shadow:0 8px 14px -6px rgba(0,0,0,.3)}
+.cabin-img{position:relative;z-index:2;box-shadow:0 8px 14px -6px rgba(0,0,0,.3)}
 .cabin-band .titlebar{border:0;padding:0;margin:0 0 .5rem}
 .cabin-band .pagetitle{color:#fff}
 .cabin-band .facts{margin:0;color:#fff}
