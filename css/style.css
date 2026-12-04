@@ -93,6 +93,12 @@ footer .sitenav a[aria-current="page"]{border-bottom-color:var(--tan)}
 .findgrid{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-m) var(--space-m)}
 @media(max-width:760px){.findgrid{grid-template-columns:1fr}}
 #find .thanks{grid-column:1/-1;color:#85706b;margin:0}
+/* drop shadow under each home page section (earlier sections sit on top so the shadow shows) */
+.hero,#stays,#contact,#find{position:relative;box-shadow:0 8px 14px -6px rgba(0,0,0,.3)}
+.hero{z-index:4}
+#stays{z-index:3}
+#contact{z-index:2}
+#find{z-index:1}
 .findlink{font-size:clamp(1.35rem,2.6vw,2rem);margin:0 0 var(--space-s)}
 .findlink a{text-underline-offset:4px}
 .findgrid iframe{display:block;width:100%;height:clamp(280px,40vw,440px);border:0;background:#dbe8d6}
