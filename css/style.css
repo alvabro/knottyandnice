@@ -92,6 +92,7 @@ footer .sitenav a[aria-current="page"]{border-bottom-color:var(--tan)}
 #find{background:var(--mauve);color:var(--pine);padding:var(--space-l) 0}
 .findgrid{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-m) var(--space-m)}
 @media(max-width:760px){.findgrid{grid-template-columns:1fr}}
+#find .thanks{grid-column:1/-1;color:#85706b;margin:0}
 .findlink{font-size:clamp(1.35rem,2.6vw,2rem);margin:0 0 var(--space-s)}
 .findlink a{text-underline-offset:4px}
 .findgrid iframe{display:block;width:100%;height:clamp(280px,40vw,440px);border:0;background:#dbe8d6}
